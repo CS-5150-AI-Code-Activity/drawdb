@@ -32,6 +32,7 @@ const defaultTypesBase = {
     hasPrecision: false,
     canIncrement: true,
   },
+  // Test addition
   MYPRIMETYPE: {
     type: "MYPRIMETYPE",
     color: intColor,
